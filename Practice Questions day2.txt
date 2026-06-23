@@ -1,0 +1,31 @@
+Practice Questions: 
+Arrow fn :
+1. that return the BMI based h,w given
+2. that check for free delivery
+ 	 rule1:  order amount > 350
+  	 else : Rs 50 for delivery charge
+
+Practice Questions: 
+(for ..in)
+1. count the number of properties
+2. find if a property exists 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
