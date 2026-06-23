@@ -1,0 +1,116 @@
+
+/*
+**************WITH BOX***********
+*/
+
+/* 
+********display: flex :
+is a CSS property that enables the Flexbox Layout.
+It makes it easy to align and arrange elements horizontally or vertically.***********
+*/
+.show-details-container {
+  display: flex;  
+
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.show-details-card {
+  width: 500px;
+  padding: 25px;
+  border-radius: 12px;
+  background-color: #ffffff;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.show-details-card h3 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.detail-box {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 15px;
+  margin-bottom: 15px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  background-color: #f8f9fa;
+}
+
+.detail-box p {
+  margin: 5px 0 0 0;
+}
+
+.icon {
+  font-size: 24px;
+  color: #0d6efd;
+}
+
+
+
+
+
+
+/* 
+
+**************WITHOUT BOX,WITH ICONS
+
+.show-details-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.show-details-card {
+  width: 450px;
+  padding: 25px;
+  border-radius: 12px;
+  background-color: white;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.show-details-card h3 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.detail-row {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin: 15px 0;
+  font-size: 18px;
+}
+
+.icon {
+  font-size: 22px;
+  color: #0d6efd;
+}
+ */
+/*
+************WITHOUT ICONS*******
+show-details-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.show-details-card {
+  width: 400px;
+  padding: 20px;
+  border-radius: 10px;
+  background-color: #f4baba;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.15);
+  text-align: center;
+}
+
+.show-details-card h3 {
+  margin-bottom: 20px;
+}
+
+.show-details-card p {
+  margin: 10px 0;
+  font-size: 16px;
+} */
